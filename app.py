@@ -8,15 +8,19 @@ import html
 from datetime import datetime
 from textwrap import dedent
 
+
 # ==========================================
 # 1. PROJECT PATHS
 # ==========================================
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-CATEGORY_MODEL_PATH = BASE_DIR / "models" / "category_model.pkl"
-URGENCY_MODEL_PATH = BASE_DIR / "models" / "urgency_model.pkl"
-CSS_PATH = Path(__file__).resolve().parent / "style.css"
-TICKETS_FILE = BASE_DIR / "dataset" / "tickets.csv"
+BASE_DIR = Path(__file__).resolve().parent
+
+CATEGORY_MODEL_PATH = BASE_DIR / "category_model.pkl"
+URGENCY_MODEL_PATH = BASE_DIR / "urgency_model.pkl"
+
+CSS_PATH = BASE_DIR / "style.css"
+
+TICKETS_FILE = BASE_DIR / "tickets.csv"
 
 # ==========================================
 # 2. PAGE CONFIGURATION
