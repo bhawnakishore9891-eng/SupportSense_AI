@@ -1,0 +1,25 @@
+ticket_id,message,category,urgency,clean_message
+NEW03000,I paid my electricity bill twice by mistake.,Billing,High,i paid my electricity bill twice by mistake
+NEW03001,My refund is still pending after two weeks.,Billing,Normal,my refund is still pending after two weeks
+NEW03002,There is an unknown transaction on my statement.,Billing,High,there is an unknown transaction on my statement
+NEW03003,I want to download last month's invoice.,Billing,Normal,i want to download last months invoice
+NEW03004,The subscription renewal amount is different from what I expected.,Billing,Normal,the subscription renewal amount is different from what i expected
+NEW03005,My card was charged but the payment confirmation failed.,Billing,High,my card was charged but the payment confirmation failed
+NEW03006,I cannot sign in even though my password is correct.,Account/Login,High,i cannot sign in even though my password is correct
+NEW03007,Please help me change the phone number on my profile.,Account/Login,Normal,please help me change the phone number on my profile
+NEW03008,My account has been locked and I cannot access my work files.,Account/Login,High,my account has been locked and i cannot access my work files
+NEW03009,I would like to update my registered email address.,Account/Login,Normal,i would like to update my registered email address
+NEW03010,The verification code is not arriving on my phone.,Account/Login,Normal,the verification code is not arriving on my phone
+NEW03011,Someone may have accessed my account without permission.,Account/Login,High,someone may have accessed my account without permission
+NEW03012,My parcel has not arrived even though the delivery date passed.,Order/Delivery,Normal,my parcel has not arrived even though the delivery date passed
+NEW03013,I received a completely different product from what I ordered.,Order/Delivery,Normal,i received a completely different product from what i ordered
+NEW03014,The delivery person marked my package delivered but I never received it.,Order/Delivery,High,the delivery person marked my package delivered but i never received it
+NEW03015,Can you tell me when my order will be shipped?,Order/Delivery,Normal,can you tell me when my order will be shipped
+NEW03016,My package contains a damaged item.,Order/Delivery,Normal,my package contains a damaged item
+NEW03017,I need to cancel an order that was placed accidentally.,Order/Delivery,Normal,i need to cancel an order that was placed accidentally
+NEW03018,The mobile application crashes every time I open the payment screen.,Technical,High,the mobile application crashes every time i open the payment screen
+NEW03019,The website takes a few extra seconds to load.,Technical,Normal,the website takes a few extra seconds to load
+NEW03020,I cannot upload documents because the page keeps freezing.,Technical,High,i cannot upload documents because the page keeps freezing
+NEW03021,The profile picture upload feature is not working.,Technical,Normal,the profile picture upload feature is not working
+NEW03022,The entire service is unavailable and our team cannot work.,Technical,High,the entire service is unavailable and our team cannot work
+NEW03023,The dashboard layout looks different after the recent update.,Technical,Normal,the dashboard layout looks different after the recent update
